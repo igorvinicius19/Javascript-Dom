@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Define a codificação de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Título da página -->
+    <title>Simulador de Planos de Internet</title>
+
+    <!-- Conecta o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Área principal do simulador -->
+    <main class="container">
+
+        <!-- Título principal -->
+        <h1>Simulador de Planos de Internet</h1>
+
+        <!-- Formulário de contratação -->
+        <form id="formulario">
+
+            <!-- Campo para informar o nome do cliente -->
+            <label for="nome">Nome do cliente</label>
+            <input type="text" id="nome">
+
+            <!-- Seleção do plano de internet -->
+            <label for="plano">Plano de internet</label>
+            <select id="plano">
+                <option value="">Selecione um plano</option>
+                <option value="79.90">200 Mega - R$ 79,90</option>
+                <option value="99.90">400 Mega - R$ 99,90</option>
+                <option value="129.90">600 Mega - R$ 129,90</option>
+                <option value="159.90">1 Giga - R$ 159,90</option>
+            </select>
+
+            <!-- Seleção do serviço adicional -->
+            <label for="servico">Serviço adicional</label>
+            <select id="servico">
+                <option value="">Selecione um serviço</option>
+                <option value="0">Nenhum - R$ 0,00</option>
+                <option value="29.90">Streaming - R$ 29,90</option>
+                <option value="19.90">Telefonia fixa - R$ 19,90</option>
+                <option value="39.90">Streaming + Telefonia - R$ 39,90</option>
+            </select>
+
+            <!-- Botão para simular a contratação -->
+            <button type="submit">Simular contratação</button>
+
+            <!-- Botão para limpar os campos -->
+            <button type="reset">Limpar</button>
+
+        </form>
+
+        <!-- Área para apresentar o resultado -->
+        <div id="resultado"></div>
+
+    </main>
+
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
